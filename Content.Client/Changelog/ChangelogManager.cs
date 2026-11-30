@@ -108,8 +108,8 @@ namespace Content.Client.Changelog
             return Task.Run(() =>
             {
                 var changelogs = new List<Changelog>();
-                var directory = new ResPath("/Changelog");
-                foreach (var file in _resource.ContentFindFiles(new ResPath("/Changelog/")))
+                var directory = new ResPath("/Changelog/_Frontline"); // Frontline - New changelog dir
+                foreach (var file in _resource.ContentFindFiles(new ResPath("/Changelog/_Frontline/"))) // Frontline - New changelog dir
                 {
                     if (file.Directory != directory || file.Extension != "yml")
                         continue;

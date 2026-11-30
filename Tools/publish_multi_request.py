@@ -11,11 +11,19 @@ VERSION = os.environ["GITHUB_SHA"]
 
 RELEASE_DIR = "release"
 
+# Frontline begin - CDN Url should be set via env var
+def get_cdn_url() -> str:
+    try:
+        return os.environ["CDN_URL"]
+    except KeyError:
+        raise RuntimeError("CDN_URL is not set")
+# Frontline end
+
 #
 # CONFIGURATION PARAMETERS
 # Forks should change these to publish to their own infrastructure.
 #
-ROBUST_CDN_URL = "https://wizards.cdn.spacestation14.com/"
+ROBUST_CDN_URL = get_cdn_url() # Frontline - CDN Url should be set via env var
 FORK_ID = "wizards"
 
 def get_publish_token() -> str:

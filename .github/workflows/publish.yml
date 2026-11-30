@@ -163,6 +163,7 @@ jobs:
       env:
         PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
         GITHUB_REPOSITORY: ${{ vars.GITHUB_REPOSITORY }}
+        CDN_URL: ${{ secrets.CDN_URL }} # Frontline - CDN Url should be set via env var
 
     # Frontline begin - No changelog without previous successful run
     #- name: Publish changelog (Discord)

@@ -24,7 +24,7 @@ def get_cdn_url() -> str:
 # Forks should change these to publish to their own infrastructure.
 #
 ROBUST_CDN_URL = get_cdn_url() # Frontline - CDN Url should be set via env var
-FORK_ID = "wizards"
+FORK_ID = "frontline" # Frontline
 
 def get_publish_token() -> str:
     try:

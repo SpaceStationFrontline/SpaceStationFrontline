@@ -1,2 +1,8 @@
 AdminOnly: false
 Entries:
+- author: Quill
+  changes:
+  - message: Setup the changelog.
+    type: Add
+  id: 1
+  time: '2026-11-30T20:51:00.0000000+00:00'

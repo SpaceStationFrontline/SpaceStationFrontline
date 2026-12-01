@@ -74,5 +74,7 @@ public sealed class AutoInternalsTests : GameTest
   components:
     - type: Loadout
       prototypes: [InternalsDummyGear]
+    - type: Inventory # Frontline - Test fails since our template doesn't have a suit storage slot
+      templateId: human # Frontline
 ";
 }

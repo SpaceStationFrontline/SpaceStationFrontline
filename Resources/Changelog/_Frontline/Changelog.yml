@@ -6,3 +6,10 @@ Entries:
     type: Add
   id: 1
   time: '2026-11-30T20:51:00.0000000+00:00'
+- author: Quill
+  changes:
+  - message: Hello World.
+    type: Add
+  id: 2
+  time: '2026-11-30T21:18:11.0000000+00:00'
+  url: https://github.com/SpaceStationFrontline/SpaceStationFrontline/pull/1

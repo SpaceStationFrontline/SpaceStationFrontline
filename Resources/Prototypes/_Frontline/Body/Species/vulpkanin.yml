@@ -1,0 +1,68 @@
+- type: entity
+  parent: AppearanceVulpkanin
+  id: FrontlineAppearanceVulpkanin
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Inventory
+    templateId: frontlinePlayer
+  - type: InitialBody
+    organs:
+      Torso: OrganVulpkaninTorso
+      Head: OrganVulpkaninHead
+      ArmLeft: OrganVulpkaninArmLeft
+      ArmRight: OrganVulpkaninArmRight
+      HandRight: OrganVulpkaninHandRight
+      HandLeft: OrganVulpkaninHandLeft
+      LegLeft: OrganVulpkaninLegLeft
+      LegRight: OrganVulpkaninLegRight
+      FootLeft: OrganVulpkaninFootLeft
+      FootRight: OrganVulpkaninFootRight
+      Eyes: OrganVulpkaninEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+
+- type: entity
+  parent:
+  - FrontlineAppearanceVulpkanin
+  - BaseSpeciesMobOrganic
+  id: FrontlineMobVulpkanin
+  name: Urist McArfArf
+  suffix: Frontline
+  components:
+  - type: DamageVisuals
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#ccac1f"
+      Burn:
+        sprite: Mobs/Effects/burn_damage.rsi
+  - type: Speech
+    speechSounds: Vulpkanin
+    speechVerb: Vulpkanin
+    allowedEmotes: [ 'Bark', 'Snarl', 'Whine', 'Howl', 'Growl' ]
+  - type: TypingIndicator
+    proto: vulpkanin
+  - type: Vocal
+    emoteSounds: MaleVulpkanin
+  - type: Wagging
+    action: ActionToggleWaggingVulpkanin
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: SulfurBlood
+        Quantity: 600
+  - type: CreamPied
+    sprite:
+      sprite: Effects/creampie.rsi
+      state: creampie_vulpkanin
+  - type: MeleeWeapon
+    animation: WeaponArcClaw
+    soundHit:
+      path: /Audio/Weapons/pierce.ogg

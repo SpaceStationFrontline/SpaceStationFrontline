@@ -2,9 +2,9 @@
   id: Arachnid
   name: species-name-arachnid
   roundStart: true
-  prototype: MobArachnid
+  prototype: FrontlineMobArachnid # Frontline
   defaultSkinTone: "#385878"
-  dollPrototype: AppearanceArachnid
+  dollPrototype: FrontlineAppearanceArachnid # Frontline
   skinColoration: Hues
   maleFirstNames: NamesArachnidFirst
   femaleFirstNames: NamesArachnidFirst

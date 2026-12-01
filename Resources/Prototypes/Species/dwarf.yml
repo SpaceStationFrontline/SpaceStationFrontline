@@ -2,8 +2,8 @@
   id: Dwarf
   name: species-name-dwarf
   roundStart: true
-  prototype: MobDwarf
-  dollPrototype: AppearanceDwarf
+  prototype: FrontlineMobDwarf # Frontline
+  dollPrototype: FrontlineAppearanceDwarf # Frontline
   skinColoration: HumanToned
   defaultSoundsBySex:
   - UnisexDwarf

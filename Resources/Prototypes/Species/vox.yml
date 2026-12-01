@@ -2,8 +2,8 @@
   id: Vox
   name: species-name-vox
   roundStart: true
-  prototype: MobVox
-  dollPrototype: AppearanceVox
+  prototype: FrontlineMobVox # Frontline
+  dollPrototype: FrontlineAppearanceVox # Frontline
   skinColoration: VoxFeathers
   defaultSkinTone: "#6c741d"
   maleFirstNames: NamesVox

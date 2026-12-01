@@ -1,0 +1,52 @@
+- type: entity
+  parent: AppearanceDwarf
+  id: FrontlineAppearanceDwarf
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Inventory
+    templateId: frontlinePlayer
+  - type: InitialBody
+    organs:
+      Torso: OrganDwarfTorso
+      Head: OrganDwarfHead
+      ArmLeft: OrganDwarfArmLeft
+      ArmRight: OrganDwarfArmRight
+      HandRight: OrganDwarfHandRight
+      HandLeft: OrganDwarfHandLeft
+      LegLeft: OrganDwarfLegLeft
+      LegRight: OrganDwarfLegRight
+      FootLeft: OrganDwarfFootLeft
+      FootRight: OrganDwarfFootRight
+      Eyes: OrganDwarfEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+
+- type: entity
+  parent:
+  - FrontlineAppearanceDwarf
+  - MobHuman
+  id: FrontlineMobDwarf
+  name: Urist McHands the Dwarf
+  suffix: Frontline
+  components:
+  - type: Vocal
+    emoteSounds: UnisexDwarf
+  - type: ReplacementAccent
+    accent: scottish
+  - type: Speech
+    speechSounds: Bass
+  - type: CreamPied
+    displacement: Dwarfism
+  - type: Damageable
+    displacement: Dwarfism
+  - type: Flammable
+    displacement: Dwarfism
+  - type: InnerBodyAnomalyVisuals
+    displacement: Dwarfism

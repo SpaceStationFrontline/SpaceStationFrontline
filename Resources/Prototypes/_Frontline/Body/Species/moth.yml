@@ -1,0 +1,66 @@
+- type: entity
+  parent: AppearanceMoth
+  id: FrontlineAppearanceMoth
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Inventory
+    templateId: frontlinePlayer
+  - type: InitialBody
+    organs:
+      Torso: OrganMothTorso
+      Head: OrganMothHead
+      ArmLeft: OrganMothArmLeft
+      ArmRight: OrganMothArmRight
+      HandRight: OrganMothHandRight
+      HandLeft: OrganMothHandLeft
+      LegLeft: OrganMothLegLeft
+      LegRight: OrganMothLegRight
+      FootLeft: OrganMothFootLeft
+      FootRight: OrganMothFootRight
+      Eyes: OrganMothEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+
+- type: entity
+  parent:
+  - FrontlineAppearanceMoth
+  - BaseSpeciesMobOrganic
+  id: FrontlineMobMoth
+  name: Urist McFluff
+  suffix: Frontline
+  components:
+  - type: ZombieAccentOverride
+    accent: zombieMoth
+  - type: Speech
+    speechVerb: Moth
+    allowedEmotes: ['Chitter', 'Squeak', 'Flap']
+  - type: TypingIndicator
+    proto: moth
+  - type: CreamPied
+    sprite:
+      sprite: Effects/creampie.rsi
+      state: creampie_moth
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: InsectBlood
+        Quantity: 600
+  - type: DamageVisuals
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#808A51"
+      Burn:
+        sprite: Mobs/Effects/burn_damage.rsi
+  - type: MothAccent
+  - type: Vocal
+    emoteSounds: UnisexMoth
+  - type: BodyEmotes
+    soundsId: MothBodyEmotes

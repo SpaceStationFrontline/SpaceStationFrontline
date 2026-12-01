@@ -2,6 +2,6 @@
   id: Human
   name: species-name-human
   roundStart: true
-  prototype: MobHuman
-  dollPrototype: AppearanceHuman
+  prototype: FrontlineMobHuman # Frontline
+  dollPrototype: FrontlineAppearanceHuman # Frontline
   skinColoration: HumanToned

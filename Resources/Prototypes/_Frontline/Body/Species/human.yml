@@ -1,0 +1,15 @@
+- type: entity
+  parent: AppearanceHuman
+  id: FrontlineAppearanceHuman
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Inventory
+    templateId: frontlinePlayer
+
+- type: entity
+  parent:
+  - FrontlineAppearanceHuman
+  - MobHuman
+  id: FrontlineMobHuman
+  name: Urist McHands
+  suffix: Frontline

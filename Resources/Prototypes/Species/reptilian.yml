@@ -2,9 +2,9 @@
   id: Reptilian
   name: species-name-reptilian
   roundStart: true
-  prototype: MobReptilian
+  prototype: FrontlineMobReptilian # Frontline
   defaultSkinTone: "#34a223"
-  dollPrototype: AppearanceReptilian
+  dollPrototype: FrontlineAppearanceReptilian # Frontline
   skinColoration: Hues
   maleFirstNames: NamesReptilianMale
   femaleFirstNames: NamesReptilianFemale

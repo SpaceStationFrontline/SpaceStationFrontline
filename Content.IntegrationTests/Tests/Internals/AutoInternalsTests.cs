@@ -61,7 +61,8 @@ public sealed class AutoInternalsTests : GameTest
   id: InternalsDummyGear
   equipment:
     mask: ClothingMaskBreath
-    suitstorage: OxygenTankFilled
+  inhand: # Frontline - Fix for the frontlinePlayer template not having a suit storage slot
+    - OxygenTankFilled # Frontline
 
 - type: job
   id: {TestInternalsDummy}

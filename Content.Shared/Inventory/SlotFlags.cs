@@ -26,6 +26,14 @@ public enum SlotFlags
     LEGS = 1 << 13,
     FEET = 1 << 14,
     SUITSTORAGE = 1 << 15,
+    // Frontline begin
+    PRIMARYWEAPON = 1 << 16,
+    SECONDARYWEAPON = 1 << 17,
+    GRENADE = 1 << 18,
+    UTILITYGRENADE = 1 << 19,
+    AMMO = 1 << 20,
+    OBJECTIVE = 1 << 21,
+    // Frontline end
     All = ~NONE,
 
     WITHOUT_POCKET = All & ~POCKET

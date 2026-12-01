@@ -94,8 +94,8 @@ jobs:
       if: ${{ github.event.inputs.skip_changelog_and_tag != 'true' }}
       id: changelog
       run: |
-        # git config user.name "Space-Wizards-Bot" # Frontline - It's fine when GHA pushes cl with their own name
-        # git config user.email "bot@spacestation14.com" # Frontline
+        git config user.name "github-actions[bot]" # Frontline - It's fine when GHA pushes cl with their own name
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com" # Frontline
         if [ -n "$(git status --porcelain Resources/Changelog/_Frontline)" ]; then # Frontline - Directory change
           git add Resources/Changelog/_Frontline # Frontline - Directory change
           if [ "$DRY_RUN" = "true" ]; then

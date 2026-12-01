@@ -24,3 +24,10 @@ Entries:
   id: 3
   time: '2026-12-01T11:23:23.0000000+00:00'
   url: https://github.com/SpaceStationFrontline/SpaceStationFrontline/pull/6
+- author: Quill
+  changes:
+  - message: Changelogs should now be properly sent to the discord channel.
+    type: Fix
+  id: 4
+  time: '2026-12-01T13:53:44.0000000+00:00'
+  url: https://github.com/SpaceStationFrontline/SpaceStationFrontline/pull/7

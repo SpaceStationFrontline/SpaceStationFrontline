@@ -1,0 +1,35 @@
+- type: emoteSounds
+  parent: MaleHuman
+  id: MaleShadowkin
+  sounds:
+    Scream:
+      collection: SlimeMaleScreams
+    Mars:
+      collection: Mars
+    Wurble:
+      collection: Wurble
+    Rumble:
+      collection: ShadowkinRumbles
+    Trill:
+      collection: ShadowkinTrills
+    Growl:
+      collection: ShadowkinGrowls
+    ShadowkinChirp:
+      collection: ShadowkinChirps
+
+- type: emoteSounds
+  parent: FemaleHuman
+  id: FemaleShadowkin
+  sounds:
+    Mars:
+      collection: Mars
+    Wurble:
+      collection: Wurble
+    Rumble:
+      collection: ShadowkinRumbles
+    Trill:
+      collection: ShadowkinTrills
+    Growl:
+      collection: ShadowkinGrowls
+    ShadowkinChirp:
+      collection: ShadowkinChirps

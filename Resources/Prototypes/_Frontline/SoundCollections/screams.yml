@@ -1,0 +1,5 @@
+- type: soundCollection
+  id: SlimeMaleScreams
+  files:
+  - /Audio/_Frontline/Voice/Slime/slime_scream_m1.ogg
+  - /Audio/_Frontline/Voice/Slime/slime_scream_m2.ogg

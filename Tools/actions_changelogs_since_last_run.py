@@ -21,15 +21,15 @@ import actions_changelog_github
 
 DEBUG = os.environ.get("SS14_CHANGELOG_DEBUG", "").lower() in {"1", "true", "yes"}
 DRY_RUN = os.environ.get("DRY_RUN", "").lower() in {"1", "true", "yes"}
-DEBUG_CHANGELOG_FILE_OLD = Path("Resources/Changelog/Old.yml")
-DEBUG_DISCORD_DUMP_FILE = Path("Resources/Changelog/DiscordDebug.md")
+DEBUG_CHANGELOG_FILE_OLD = Path("Resources/Changelog/_Frontline/Old.yml") # Frontline
+DEBUG_DISCORD_DUMP_FILE = Path("Resources/Changelog/_Frontline/DiscordDebug.md") # Frontline
 
 # https://discord.com/developers/docs/resources/webhook
 DISCORD_SPLIT_LIMIT = 2000
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 TRUNCATION_SUFFIX = " [...]"
 
-CHANGELOG_FILE = "Resources/Changelog/Changelog.yml"
+CHANGELOG_FILE = "Resources/Changelog/_Frontline/Changelog.yml" # Frontline
 
 TYPES_TO_EMOJI = {"Fix": "🐛", "Add": "🆕", "Remove": "❌", "Tweak": "⚒️"}
 

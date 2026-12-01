@@ -31,7 +31,7 @@ jobs:
     env:
       DRY_RUN: ${{ github.event.inputs.dry_run == 'true' }}
     permissions:
-      contents: read
+      contents: write # Frontline - Changelogs should be able to be written to the repo
       issues: read
       actions: read
       pull-requests: write
@@ -94,23 +94,21 @@ jobs:
       if: ${{ github.event.inputs.skip_changelog_and_tag != 'true' }}
       id: changelog
       run: |
-        git config user.name "Space-Wizards-Bot"
-        git config user.email "bot@spacestation14.com"
+        # git config user.name "Space-Wizards-Bot" # Frontline - It's fine when GHA pushes cl with their own name
+        # git config user.email "bot@spacestation14.com" # Frontline
         if [ -n "$(git status --porcelain Resources/Changelog/_Frontline)" ]; then # Frontline - Directory change
           git add Resources/Changelog/_Frontline # Frontline - Directory change
           if [ "$DRY_RUN" = "true" ]; then
             echo "DRY-RUN: staged files:"
             git diff --cached --name-only | sed 's/^/DRY-RUN:   /'
             if git commit -m "Update changelog"; then
-              git push --dry-run "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}" || true
+              git push --dry-run "https://github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}" || true # Frontline
               # Roll back the throwaway commit. Required by following step dry-run mode.
               git reset --soft HEAD~1
             fi
           else
             git commit -m "Update changelog"
-            git -c http.https://github.com/.extraheader= \
-              push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
-              "HEAD:${GITHUB_REF_NAME}"
+            git push "https://github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}" # Frontline
             echo "committed=true" >> "$GITHUB_OUTPUT"
           fi
         fi
@@ -128,24 +126,24 @@ jobs:
           echo "DRY-RUN: would create tag '${VERSION_TAG}' at ${HEAD_SHA} and push it."
         else
           git tag "${VERSION_TAG}"
-          git -c http.https://github.com/.extraheader= \
-            push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
-            "refs/tags/${VERSION_TAG}"
+          git push "https://github.com/${GITHUB_REPOSITORY}.git" "refs/tags/${VERSION_TAG}" # Frontline
         fi
 
-    - name: Create PR from stable to master
-      env:
-        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      run: |
-        if [ -z "$(gh pr list --repo "$GITHUB_REPOSITORY" --head stable --base master --state open --json number --jq '.[].number')" ]; then
-          if [ "$DRY_RUN" = "true" ]; then
-            gh pr create --dry-run --repo "$GITHUB_REPOSITORY" --base master --head stable --title "Stable to master sync after release" --body "Sync from release to master." || echo "::warning::DRY-RUN: PR would not be created (see gh output above)."
-          else
-            gh pr create --repo "$GITHUB_REPOSITORY" --base master --head stable --title "Update changelog" --body "Sync from release to master."
-          fi
-        else
-          echo "Merge from stable to master PR already exist, skipping."
-        fi
+    # Frontline begin - We don't have a stable branch
+    # - name: Create PR from stable to master
+    #  env:
+    #    GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    #  run: |
+    #    if [ -z "$(gh pr list --repo "$GITHUB_REPOSITORY" --head stable --base master --state open --json number --jq '.[].number')" ]; then
+    #      if [ "$DRY_RUN" = "true" ]; then
+    #        gh pr create --dry-run --repo "$GITHUB_REPOSITORY" --base master --head stable --title "Stable to master sync after release" --body "Sync from release to master." || echo "::warning::DRY-RUN: PR would not be created (see gh output above)."
+    #      else
+    #        gh pr create --repo "$GITHUB_REPOSITORY" --base master --head stable --title "Update changelog" --body "Sync from release to master."
+    #      fi
+    #    else
+    #      echo "Merge from stable to master PR already exist, skipping."
+    #    fi
+    # Frontline end
 
     - name: Build Packaging
       run: dotnet build Content.Packaging --configuration Release --no-restore /m

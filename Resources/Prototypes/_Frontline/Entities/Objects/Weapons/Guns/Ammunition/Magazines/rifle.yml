@@ -1,0 +1,43 @@
+- type: entity
+  parent: [ BaseItem, BaseSecurityContraband ]
+  id: FrontlineMagazineRifle
+  name: "magazine (.20 rifle)"
+  suffix: Frontline
+  description: 25-round double stack magazine for combat rifles. Intended to hold general-purpose kinetic ammunition.
+  components:
+  - type: Clothing
+    quickEquip: false
+    slots: [Belt, Ammo]
+  - type: Tag
+    tags:
+      - FrontlineMagazineRifle
+      - FrontlineAmmo
+  - type: Item
+    size: Small
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      right:
+      - state: inhand-right-mag
+  - type: BallisticAmmoProvider
+    mayTransfer: true
+    whitelist:
+      tags:
+        - CartridgeRifle
+    capacity: 25
+    proto: CartridgeRifle
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Ammunition/Magazine/Rifle/rifle_mag.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    magState: mag
+    steps: 2
+    zeroVisible: false
+  - type: Appearance

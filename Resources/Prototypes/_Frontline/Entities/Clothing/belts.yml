@@ -1,0 +1,68 @@
+- type: entity
+  parent: ClothingBeltStorageBase
+  id: FrontlineClothingBeltAmmo
+  name: ammo belt
+  suffix: Frontline
+  description: Holds magazines and other ammunition.
+  components:
+  - type: Sprite
+    sprite: Clothing/Belt/utility.rsi
+  - type: Clothing
+    sprite: Clothing/Belt/utility.rsi
+    slots: [Ammo]
+    clothingVisuals:
+      ammo:
+      - state: equipped-BELT
+  - type: Storage
+    whitelist:
+      tags:
+      - FrontlineAmmo
+  - type: Tag
+    tags:
+    - FrontlineAmmoBelt
+
+- type: entity
+  parent: ClothingBeltStorageBase
+  id: FrontlineClothingBeltGrenade
+  name: grenade belt
+  suffix: Frontline
+  description: Holds lethal grenades.
+  components:
+  - type: Sprite
+    sprite: Clothing/Belt/utility.rsi
+  - type: Clothing
+    sprite: Clothing/Belt/utility.rsi
+    slots: [Grenade]
+    clothingVisuals:
+      grenade:
+      - state: equipped-BELT
+  - type: Storage
+    whitelist:
+      tags:
+      - FrontlineGrenade
+  - type: Tag
+    tags:
+    - FrontlineGrenadeBelt
+
+- type: entity
+  parent: ClothingBeltStorageBase
+  id: FrontlineClothingBeltUtilityGrenade
+  name: utility grenade belt
+  suffix: Frontline
+  description: Holds utility grenades like flashbangs.
+  components:
+  - type: Sprite
+    sprite: Clothing/Belt/utility.rsi
+  - type: Clothing
+    sprite: Clothing/Belt/utility.rsi
+    slots: [UtilityGrenade]
+    clothingVisuals:
+      utilityGrenade:
+      - state: equipped-BELT
+  - type: Storage
+    whitelist:
+      tags:
+      - FrontlineUtilityGrenade
+  - type: Tag
+    tags:
+    - FrontlineUtilityGrenadeBelt

@@ -1,0 +1,35 @@
+- type: Tag
+  id: FrontlinePrimaryWeapon
+
+- type: Tag
+  id: FrontlineSecondaryWeapon
+
+- type: Tag
+  id: FrontlineGrenade
+
+- type: Tag
+  id: FrontlineUtilityGrenade
+
+- type: Tag
+  id: FrontlineObjective
+
+- type: Tag
+  id: FrontlineAmmo
+
+
+- type: Tag
+  id: FrontlineMagazineRifle
+
+- type: Tag
+  id: FrontlineMagazinePistol
+
+
+- type: Tag
+  id: FrontlineAmmoBelt
+
+- type: Tag
+  id: FrontlineGrenadeBelt
+
+
+- type: Tag
+  id: FrontlineUtilityGrenadeBelt

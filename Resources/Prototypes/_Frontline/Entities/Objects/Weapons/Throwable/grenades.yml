@@ -1,0 +1,40 @@
+- type: entity
+  name: flashbang
+  suffix: Frontline
+  description: Eeeeeeeeeeeeeeeeeeeeee.
+  parent: [FragileGrenadeBase, TimerGrenadeBase, BaseSecurityContraband]
+  id: FrontlineGrenadeFlashBang
+  components:
+  - type: Clothing
+    quickEquip: false
+    slots: [Belt, UtilityGrenade]
+  - type: Sprite
+    sprite: Objects/Weapons/Grenades/flashbang.rsi
+  - type: FlashOnTrigger
+    keysIn:
+    - timer
+    range: 7
+  - type: EmitSoundOnTrigger
+    keysIn:
+    - timer
+    sound:
+      path: "/Audio/Effects/flash_bang.ogg"
+    positional: true
+  - type: DeleteOnTrigger
+    keysIn:
+    - timer
+  - type: SpawnOnTrigger
+    keysIn:
+    - timer
+    proto: GrenadeFlashEffect
+    predicted: true
+  - type: Appearance
+  - type: TimerTriggerVisuals
+    primingSound:
+      path: /Audio/Effects/countdown.ogg
+  - type: GuideHelp
+    guides:
+    - Security
+    - Antagonists
+  - type: Tag
+    tags: [HandGrenade, GrenadeFlashBang, FrontlineUtilityGrenade]

@@ -13,3 +13,14 @@ Entries:
   id: 2
   time: '2026-11-30T21:18:11.0000000+00:00'
   url: https://github.com/SpaceStationFrontline/SpaceStationFrontline/pull/1
+- author: Quill
+  changes:
+  - message: Added a new inventory loadout.
+    type: Add
+  - message: Added a basic primary rifle and secondary pistol, together with a normal grenade and a flashbang.
+    type: Add
+  - message: Added ammo, grenade and utility belts.
+    type: Add
+  id: 3
+  time: '2026-12-01T11:23:23.0000000+00:00'
+  url: https://github.com/SpaceStationFrontline/SpaceStationFrontline/pull/6

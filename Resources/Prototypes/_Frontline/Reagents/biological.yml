@@ -33,3 +33,21 @@
     leader: true
     friendly: true
     guidebookText: entity-effect-guidebook-dna-imprint
+
+- type: reagent
+  parent: Blood
+  id: FrontlineBlackBlood
+  name: reagent-name-black-blood
+  group: Biological
+  desc: reagent-desc-black-blood
+  flavor: metallic
+  color: "#1c1624"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-inky
+  plantMetabolism:
+  - !type:DnaImprint
+    reagent: FrontlineBlackBlood
+    minScale: 5
+    leader: true
+    friendly: true
+    guidebookText: entity-effect-guidebook-dna-imprint

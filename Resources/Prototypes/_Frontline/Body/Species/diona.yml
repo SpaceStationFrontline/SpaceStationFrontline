@@ -1,0 +1,59 @@
+- type: entity
+  parent: AppearanceDiona
+  id: FrontlineAppearanceDiona
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Inventory
+    templateId: frontlinePlayer
+  - type: InitialBody
+    organs:
+      Torso: OrganDionaTorso
+      Head: OrganDionaHead
+      ArmLeft: OrganDionaArmLeft
+      ArmRight: OrganDionaArmRight
+      HandRight: OrganDionaHandRight
+      HandLeft: OrganDionaHandLeft
+      LegLeft: OrganDionaLegLeft
+      LegRight: OrganDionaLegRight
+      FootLeft: OrganDionaFootLeft
+      FootRight: OrganDionaFootRight
+      Eyes: OrganDionaEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+
+- type: entity
+  parent:
+  - FrontlineAppearanceDiona
+  - BaseSpeciesMobOrganic
+  id: FrontlineMobDiona
+  name: Urist McPlants
+  suffix: Frontline
+  components:
+  - type: DamageVisuals
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#cd7314"
+      Burn:
+        sprite: Mobs/Effects/burn_damage.rsi
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: FrontlineSapBlood
+        Quantity: 600
+  - type: Speech
+    speechVerb: Plant
+    allowedEmotes: ['Chirp']
+  - type: Vocal
+    emoteSounds: UnisexDiona
+  - type: TypingIndicator
+    proto: diona
+  - type: BodyEmotes
+    soundsId: DionaBodyEmotes

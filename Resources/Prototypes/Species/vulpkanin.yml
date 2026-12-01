@@ -2,9 +2,9 @@
   id: Vulpkanin
   name: species-name-vulpkanin
   roundStart: true
-  prototype: MobVulpkanin
+  prototype: FrontlineMobVulpkanin # Frontline
   defaultSkinTone: "#5a3f2d"
-  dollPrototype: AppearanceVulpkanin
+  dollPrototype: FrontlineAppearanceVulpkanin # Frontline
   skinColoration: VulpkaninColors
   maleFirstNames: names_vulpkanin_male
   femaleFirstNames: names_vulpkanin_female

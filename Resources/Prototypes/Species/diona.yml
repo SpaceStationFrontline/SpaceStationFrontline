@@ -2,9 +2,9 @@
   id: Diona
   name: species-name-diona
   roundStart: true
-  prototype: MobDiona
+  prototype: FrontlineMobDiona # Frontline
   defaultSkinTone: "#cdb369"
-  dollPrototype: AppearanceDiona
+  dollPrototype: FrontlineAppearanceDiona # Frontline
   skinColoration: Hues
   maleFirstNames: NamesDionaFirst
   femaleFirstNames: NamesDionaFirst

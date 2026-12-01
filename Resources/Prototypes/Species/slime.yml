@@ -2,9 +2,9 @@
   id: SlimePerson
   name: species-name-slime
   roundStart: true
-  prototype: MobSlimePerson
+  prototype: FrontlineMobSlimePerson # Frontline
   defaultSkinTone: "#b8b8b8"
-  dollPrototype: AppearanceSlimePerson
+  dollPrototype: FrontlineAppearanceSlimePerson # Frontline
   skinColoration: Hues
   defaultSoundsBySex:
   - MaleSlime

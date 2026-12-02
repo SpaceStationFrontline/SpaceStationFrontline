@@ -51,3 +51,21 @@
     leader: true
     friendly: true
     guidebookText: entity-effect-guidebook-dna-imprint
+
+- type: reagent
+  parent: Blood
+  id: FrontlineAvalimmoniaBlood
+  name: reagent-name-avalimmonia-blood
+  group: Biological
+  desc: reagent-desc-avalimmonia-blood
+  flavor: beer
+  color: "#6C3BAA"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-avalimmonia-blood
+  plantMetabolism:
+  - !type:DnaImprint
+    reagent: FrontlineAvalimmoniaBlood
+    minScale: 5
+    leader: true
+    friendly: true
+    guidebookText: entity-effect-guidebook-dna-imprint

@@ -1,0 +1,19 @@
+- files: ["resomi_chirp1.ogg", "resomi_chirp2.ogg", "resomi_chirp3.ogg", "resomi_chirp4.ogg", "resomi_chirp5.ogg"]
+  copyright: "Bird Chirps by whiskeyecho, Taken from https://freesound.org/. Converted to mono for Frontline"
+  license: "CC0-1.0"
+  source: "https://freesound.org/s/727256/"
+
+- files: ["resomi_call_1.ogg", "resomi_call_2.ogg", "resomi_scree_1.ogg", "resomi_scree_2.ogg", "resomi_squawk_1.ogg", "resomi_whistle.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from public wildlife sound library xeno-canto.org"
+  source: "https://xeno-canto.org"
+
+- files: ["trill1.ogg", "trill2.ogg", "trill3.ogg"]
+  license: "CC0-1.0"
+  copyright: "Taken from https://pixabay.com/"
+  source: "https://github.com/ss14Starlight/space-station-14"
+
+- files: ["resomi_deathgasp.ogg"]
+  license: "CC0-1.0"
+  copyright: "Moluccan Cockatoo - Bird Call taken from freesound.org"
+  source: "https://freesound.org/people/Shark_Anthony/sounds/703552/"

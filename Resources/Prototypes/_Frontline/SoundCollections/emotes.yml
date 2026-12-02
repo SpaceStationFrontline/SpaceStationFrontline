@@ -1,0 +1,30 @@
+- type: soundCollection
+  id: Mars
+  files:
+  - /Audio/_EinsteinEngines/Voice/Shadowkin/mar.ogg
+
+- type: soundCollection
+  id: Wurble
+  files:
+  - /Audio/_Goobstation/Voice/Resomi/wurble.ogg
+
+- type: soundCollection
+  id: ShadowkinRumbles
+  files:
+  - /Audio/_Byrd/Voice/Shadowkin/Shadowkin-rumbles.ogg
+
+- type: soundCollection
+  id: ShadowkinTrills
+  files:
+  - /Audio/_Byrd/Voice/Shadowkin/Shadowkin-purrs.ogg
+  - /Audio/_Byrd/Voice/Shadowkin/Shadowkin-trills.ogg
+
+- type: soundCollection
+  id: ShadowkinGrowls
+  files:
+  - /Audio/_Byrd/Voice/Shadowkin/Shadowkin-growl.ogg
+
+- type: soundCollection
+  id: ShadowkinChirps
+  files:
+  - /Audio/_Byrd/Voice/Shadowkin/Shadowkin-chirps.ogg

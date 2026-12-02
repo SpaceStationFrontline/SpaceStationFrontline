@@ -1,0 +1,15 @@
+#Shadowkin emote love - sounds edited by 7wuf
+- files: ["Shadowkin-rumbles"]
+  license: "CC0-1.0"
+  copyright: "Rodents - American Guinea Pig, Rumble and Sniff, Close Perspective, freesound"
+  source: "https://freesound.org/people/TheKingOfGeeks360/sounds/759812/"
+
+- files: ["Shadowkin-growl"]
+  license: "CC-BY-4.0"
+  copyright: "wolf-growl.wav, freesound"
+  source: "https://freesound.org/people/newagesoup/sounds/338674/"
+
+- files: ["Shadowkin-purrs", "Shadowkin-trills","Shadowkin-chirps"]
+  license: "CC-BY-4.0"
+  copyright: "HappyCat.wav, freesound"
+  source: "https://freesound.org/people/HerbertBoland/sounds/28305/"

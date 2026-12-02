@@ -1,0 +1,188 @@
+- type: markingsGroup
+  parent: Undergarments
+  id: Shadowkin
+  limits:
+    enum.HumanoidVisualLayers.Hair:
+      limit: 1
+      required: false
+    enum.HumanoidVisualLayers.HeadTop:
+      limit: 6
+      required: true
+      default: [ EarsShadowkin ]
+    enum.HumanoidVisualLayers.Tail:
+      limit: 1
+      required: true
+      default: [ TailShadowkin ]
+    enum.HumanoidVisualLayers.Chest:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.LArm:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.RArm:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.LHand:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.RHand:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.LFoot:
+      limit: 8
+      required: false
+    enum.HumanoidVisualLayers.RFoot:
+      limit: 8
+      required: false
+
+- type: entity
+  parent: BaseSpeciesAppearance
+  id: FrontlineAppearanceShadowkin
+  categories: [ HideSpawnMenu ]
+  name: shadowkin appearance
+  components:
+  - type: Inventory
+    templateId: frontlinePlayer
+  - type: InitialBody
+    organs:
+      Torso: OrganShadowkinTorso
+      Head: OrganShadowkinHead
+      ArmLeft: OrganShadowkinArmLeft
+      ArmRight: OrganShadowkinArmRight
+      HandRight: OrganShadowkinHandRight
+      HandLeft: OrganShadowkinHandLeft
+      LegLeft: OrganShadowkinLegLeft
+      LegRight: OrganShadowkinLegRight
+      FootLeft: OrganShadowkinFootLeft
+      FootRight: OrganShadowkinFootRight
+      Eyes: OrganShadowkinEyes
+      Brain: OrganHumanBrain
+      Tongue: OrganHumanTongue
+      Appendix: OrganHumanAppendix
+      Ears: OrganHumanEars
+      Lungs: OrganHumanLungs
+      Heart: OrganHumanHeart
+      Stomach: OrganHumanStomach
+      Liver: OrganHumanLiver
+      Kidneys: OrganHumanKidneys
+  - type: HumanoidProfile
+    species: Shadowkin
+
+- type: entity
+  parent:
+  - FrontlineAppearanceShadowkin
+  - BaseSpeciesMobOrganic
+  id: FrontlineMobShadowkin
+  name: Urist McShadowkin
+  suffix: Frontline
+  components:
+  - type: Speech
+    allowedEmotes: [ 'Mars', 'Wurble', 'Rumble', 'Trill', 'Growl', 'ShadowkinChirp' ]
+  - type: Vocal
+    emoteSounds: MaleShadowkin
+  - type: TypingIndicator
+    proto: alien
+  - type: Bloodstream
+    bloodReferenceSolution:
+      reagents:
+      - ReagentId: FrontlineBlackBlood
+        Quantity: 600
+  - type: DamageVisuals
+    damageOverlayGroups:
+      Brute:
+        sprite: Mobs/Effects/brute_damage.rsi
+        color: "#6C3BAA"
+      Burn:
+        sprite: Mobs/Effects/burn_damage.rsi
+  - type: MeleeWeapon
+    animation: WeaponArcClaw
+    soundHit:
+      collection: AlienClaw
+
+- type: entity
+  parent: OrganBaseOrganic
+  id: OrganShadowkin
+  abstract: true
+  suffix: Shadowkin
+
+- type: entity
+  id: OrganShadowkinVisual
+  abstract: true
+  components:
+  - type: VisualOrgan
+    data:
+      sprite: _EinsteinEngines/Mobs/Species/Shadowkin/parts.rsi
+  - type: VisualOrganMarkings
+    markingData:
+      group: Shadowkin
+
+- type: entity
+  parent: [ OrganShadowkin, OrganShadowkinVisual ]
+  id: OrganShadowkinExternal
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _EinsteinEngines/Mobs/Species/Shadowkin/parts.rsi
+
+- type: entity
+  parent: [ OrganBaseTorsoSexed, OrganBaseTorso, OrganShadowkinExternal ]
+  id: OrganShadowkinTorso
+
+- type: entity
+  parent: [ OrganBaseHeadSexed, OrganBaseHead, OrganShadowkinExternal ]
+  id: OrganShadowkinHead
+  components:
+  - type: VisualOrganMarkings
+    hideableLayers:
+    - enum.HumanoidVisualLayers.HeadTop
+    markingsDisplacement:
+      Hair:
+        sizeMaps:
+          32:
+            sprite: _Omu/Mobs/Species/Shadowkin/displacement.rsi
+            state: hair
+
+- type: entity
+  parent: [ OrganBaseArmLeft, OrganShadowkinExternal ]
+  id: OrganShadowkinArmLeft
+
+- type: entity
+  parent: [ OrganBaseArmRight, OrganShadowkinExternal ]
+  id: OrganShadowkinArmRight
+
+- type: entity
+  parent: [ OrganBaseHandLeft, OrganShadowkinExternal ]
+  id: OrganShadowkinHandLeft
+
+- type: entity
+  parent: [ OrganBaseHandRight, OrganShadowkinExternal ]
+  id: OrganShadowkinHandRight
+
+- type: entity
+  parent: [ OrganBaseLegLeft, OrganShadowkinExternal ]
+  id: OrganShadowkinLegLeft
+
+- type: entity
+  parent: [ OrganBaseLegRight, OrganShadowkinExternal ]
+  id: OrganShadowkinLegRight
+
+- type: entity
+  parent: [ OrganBaseFootLeft, OrganShadowkinExternal ]
+  id: OrganShadowkinFootLeft
+
+- type: entity
+  parent: [ OrganBaseFootRight, OrganShadowkinExternal ]
+  id: OrganShadowkinFootRight
+
+- type: entity
+  parent: [ OrganShadowkinVisual, OrganBaseEyes, OrganShadowkin ]
+  id: OrganShadowkinEyes
+  components:
+  - type: Sprite
+    sprite: Mobs/Species/Human/organs.rsi

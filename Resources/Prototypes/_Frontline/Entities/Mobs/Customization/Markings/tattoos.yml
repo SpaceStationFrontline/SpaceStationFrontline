@@ -1,0 +1,27 @@
+- type: marking
+  id: TattooEyeRightGlowy
+  bodyPart: Eyes
+  groupWhitelist: [ Human, Slime, Reptilian, Vulpkanin, Shadowkin ]
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+          negative: true
+  sprites:
+  - sprite: Mobs/Customization/tattoos.rsi
+    state: tattoo_eye_r
+    shader: unshaded
+
+- type: marking
+  id: TattooEyeLeftGlowy
+  bodyPart: Eyes
+  groupWhitelist: [ Human, Slime, Reptilian, Vulpkanin, Shadowkin ]
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+          negative: true
+  sprites:
+  - sprite: Mobs/Customization/tattoos.rsi
+    state: tattoo_eye_l
+    shader: unshaded

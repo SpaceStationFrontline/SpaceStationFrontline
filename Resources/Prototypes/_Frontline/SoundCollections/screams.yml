@@ -3,3 +3,8 @@
   files:
   - /Audio/_Frontline/Voice/Slime/slime_scream_m1.ogg
   - /Audio/_Frontline/Voice/Slime/slime_scream_m2.ogg
+
+- type: soundCollection
+  id: ResomiScreams
+  files:
+  - /Audio/_Floofstation/Voice/Avali/avali_scream.ogg

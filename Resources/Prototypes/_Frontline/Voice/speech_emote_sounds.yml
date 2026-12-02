@@ -33,3 +33,69 @@
       collection: ShadowkinGrowls
     ShadowkinChirp:
       collection: ShadowkinChirps
+
+- type: emoteSounds
+  parent: MaleHuman
+  id: MaleAvali
+  sounds:
+    Scream:
+      collection: ResomiScreams
+    Laugh:
+      collection: ResomiLaugh
+    Yawn:
+      path: /Audio/_Starlight/Voice/Resomi/resomi_deathgasp.ogg
+    Crying:
+      collection: ResomiCry
+    Whistle:
+      path: /Audio/_Starlight/Voice/Resomi/resomi_whistle.ogg
+    Hiss:
+      collection: CatHisses
+    Growl:
+      collection: FelinidGrowls
+    Chirp:
+      collection: ResomiChirp
+    Trill:
+      collection: Trill
+    Warble:
+      collection: Warble
+    Wurble:
+      collection: Wurble
+    Scree:
+      collection: ResomiScrees
+    Call:
+      collection: ResomiCalls
+    Squawk:
+      collection: ResomiSquawk
+
+- type: emoteSounds
+  parent: FemaleHuman
+  id: FemaleAvali
+  sounds:
+    Scream:
+      collection: ResomiScreams
+    Laugh:
+      collection: ResomiLaugh
+    Yawn:
+      path: /Audio/_Starlight/Voice/Resomi/resomi_deathgasp.ogg
+    Crying:
+      collection: ResomiCry
+    Whistle:
+      path: /Audio/_Starlight/Voice/Resomi/resomi_whistle.ogg
+    Hiss:
+      collection: CatHisses
+    Growl:
+      collection: FelinidGrowls
+    Chirp:
+      collection: ResomiChirp
+    Trill:
+      collection: Trill
+    Warble:
+      collection: Warble
+    Wurble:
+      collection: Wurble
+    Scree:
+      collection: ResomiScrees
+    Call:
+      collection: ResomiCalls
+    Squawk:
+      collection: ResomiSquawk

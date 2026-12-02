@@ -28,3 +28,56 @@
   id: ShadowkinChirps
   files:
   - /Audio/_Byrd/Voice/Shadowkin/Shadowkin-chirps.ogg
+
+- type: soundCollection
+  id: ResomiLaugh
+  files:
+  - /Audio/_Floofstation/Voice/Avali/avali_laugh.ogg
+
+- type: soundCollection
+  id: ResomiCry
+  files:
+  - /Audio/_Floofstation/Voice/Avali/avali_cry.ogg
+
+- type: soundCollection
+  id: ResomiChirp
+  files:
+  - /Audio/_Starlight/Voice/Resomi/resomi_chirp1.ogg
+  - /Audio/_Starlight/Voice/Resomi/resomi_chirp2.ogg
+  - /Audio/_Starlight/Voice/Resomi/resomi_chirp3.ogg
+  - /Audio/_Starlight/Voice/Resomi/resomi_chirp4.ogg
+  - /Audio/_Starlight/Voice/Resomi/resomi_chirp5.ogg
+
+- type: soundCollection
+  id: ResomiScrees
+  files:
+  - /Audio/_Starlight/Voice/Resomi/resomi_scree_1.ogg
+  - /Audio/_Starlight/Voice/Resomi/resomi_scree_2.ogg
+
+- type: soundCollection
+  id: ResomiCalls
+  files:
+  - /Audio/_Starlight/Voice/Resomi/resomi_call_1.ogg
+  - /Audio/_Starlight/Voice/Resomi/resomi_call_2.ogg
+
+- type: soundCollection
+  id: ResomiSquawk
+  files:
+  - /Audio/_Starlight/Voice/Resomi/resomi_squawk_1.ogg
+
+- type: soundCollection
+  id: Trill
+  files:
+  - /Audio/_Starlight/Voice/Resomi/trill1.ogg
+  - /Audio/_Starlight/Voice/Resomi/trill2.ogg
+  - /Audio/_Starlight/Voice/Resomi/trill3.ogg
+
+- type: soundCollection
+  id: Warble
+  files:
+  - /Audio/_Goobstation/Voice/Resomi/warble.ogg
+
+- type: soundCollection
+  id: FelinidGrowls
+  files:
+  - /Audio/Nyanotrasen/Voice/Felinid/cat_growl1.ogg

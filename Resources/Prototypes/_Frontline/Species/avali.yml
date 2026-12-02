@@ -1,0 +1,23 @@
+- type: species
+  id: Avali
+  name: species-name-avali
+  roundStart: true
+  prototype: FrontlineMobAvali
+  defaultSkinTone: "#D2B48C"
+  dollPrototype: FrontlineAppearanceAvali
+  skinColoration: Hues
+  naming: FirstLast
+  maleFirstNames: NamesAvaliFirst
+  femaleFirstNames: NamesAvaliFirst
+  lastNames: NamesAvaliPacks
+  minAge: 23
+  youngAge: 103
+  oldAge: 257
+  maxAge: 430
+  defaultSoundsBySex:
+  - MaleAvali
+  - FemaleAvali
+  - MaleAvali
+  voices:
+  - MaleAvali
+  - FemaleAvali

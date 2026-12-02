@@ -3,9 +3,17 @@ chat-emote-name-wurble = Wurble
 chat-emote-name-rumble = Rumble
 chat-emote-name-trill = Trill
 chat-emote-name-shadowkin-chirp = Chirp
+chat-emote-name-warble = Warble
+chat-emote-name-scree = Scree
+chat-emote-name-call = Call
+chat-emote-name-squawk = Squawk
 
 chat-emote-msg-mars = mars.
 chat-emote-msg-wurble = wurbles!
 chat-emote-msg-rumble = rumbles.
 chat-emote-msg-trill = trills.
 chat-emote-msg-shadowkin-chirp = chirps!
+chat-emote-msg-warble = warbles!
+chat-emote-msg-scree = screes.
+chat-emote-msg-call = calls.
+chat-emote-msg-squawk = squawks.

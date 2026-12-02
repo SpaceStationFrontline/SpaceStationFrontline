@@ -1,0 +1,11 @@
+- type: localizedDataset
+  id: NamesAvaliFirst
+  values:
+    prefix: names-avali-first-dataset-
+    count: 20
+
+- type: localizedDataset
+  id: NamesAvaliPacks
+  values:
+    prefix: names-avali-packs-dataset-
+    count: 14

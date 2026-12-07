@@ -21,7 +21,7 @@ namespace Content.Client.Changelog
         [Dependency] private readonly IConfigurationManager _configManager = default!;
 
         private const string SawmillName = "changelog";
-        public const string MainChangelogName = "Omulog";
+        public const string MainChangelogName = "Changelog"; // Frontline
 
         private ISawmill _sawmill = default!;
 

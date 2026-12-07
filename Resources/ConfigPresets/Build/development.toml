@@ -13,6 +13,11 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
+# Frontline begin - Load frontline specific settings
+[config]
+presets = "_Frontline/core,_Frontline/development"
+# Frontline end
+
 [game]
 # Straight in-game baby
 lobbyenabled = false

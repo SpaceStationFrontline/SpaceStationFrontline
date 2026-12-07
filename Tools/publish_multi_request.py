@@ -29,7 +29,7 @@ def get_cdn_url() -> str:
 # Forks should change these to publish to their own infrastructure.
 #
 ROBUST_CDN_URL = get_cdn_url() # Frontline - CDN Url should be set via env var
-FORK_ID = "OmuStation"
+FORK_ID = "frontline" # Frontline
 
 def main():
     session = requests.Session()

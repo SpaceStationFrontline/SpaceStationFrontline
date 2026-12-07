@@ -21,8 +21,8 @@ changelog-version-tag = { $fork }/{ $version }
 changelog-button = Changelog
 changelog-button-new-entries = Changelog (new!)
 
-# Goobstation
-changelog-tab-title-Changelog = Wizden
+# Frontline
+changelog-tab-title-Changelog = Changelog
 changelog-tab-title-Admin = Admin
 changelog-tab-title-Maps = Maps
 changelog-tab-title-Rules = Rules

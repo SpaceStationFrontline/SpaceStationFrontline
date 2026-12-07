@@ -113,6 +113,13 @@ public sealed partial class ChatSystem : SharedChatSystem
     {
         base.Initialize();
 
+        // Frontline begin - Preset variables so server doesn't crash when sending an announcement at startup
+        _loocEnabled = _configurationManager.GetCVar(CCVars.LoocEnabled);
+        _deadLoocEnabled = _configurationManager.GetCVar(CCVars.DeadLoocEnabled);
+        _critLoocEnabled = _configurationManager.GetCVar(CCVars.CritLoocEnabled);
+        _DeadchatEnabled = _configurationManager.GetCVar(RMCCVars.RMCDeadChatEnabled);
+        // Frontline end
+
         Subs.CVar(_configurationManager, CCVars.LoocEnabled, OnLoocEnabledChanged, true);
         Subs.CVar(_configurationManager, CCVars.DeadLoocEnabled, OnDeadLoocEnabledChanged, true);
         Subs.CVar(_configurationManager, CCVars.CritLoocEnabled, OnCritLoocEnabledChanged, true);

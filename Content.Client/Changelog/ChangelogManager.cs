@@ -21,7 +21,7 @@ namespace Content.Client.Changelog
         [Dependency] private readonly IConfigurationManager _configManager = default!;
 
         private const string SawmillName = "changelog";
-        public const string MainChangelogName = "Omulog";
+        public const string MainChangelogName = "Changelog"; // Frontline
 
         private ISawmill _sawmill = default!;
 
@@ -110,8 +110,8 @@ namespace Content.Client.Changelog
             return Task.Run(() =>
             {
                 var changelogs = new List<Changelog>();
-                var directory = new ResPath("/Changelog");
-                foreach (var file in _resource.ContentFindFiles(new ResPath("/Changelog/")))
+                var directory = new ResPath("/Changelog/_Frontline"); // Frontline
+                foreach (var file in _resource.ContentFindFiles(new ResPath("/Changelog/_Frontline/"))) // Frontline
                 {
                     if (file.Directory != directory || file.Extension != "yml")
                         continue;

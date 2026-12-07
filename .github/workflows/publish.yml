@@ -52,7 +52,7 @@ jobs:
         git fetch --depth=1
 
     # kill old obj
-    - name: Kill old 
+    - name: Kill old
       run: |
         find . -type d \( -name bin -o -name obj \) -prune -exec rm -rf '{}' +
 
@@ -76,6 +76,7 @@ jobs:
       env:
         PUBLISH_TOKEN: ${{ secrets.PUBLISH_TOKEN }}
         GITHUB_REPOSITORY: ${{ vars.GITHUB_REPOSITORY }}
+        CDN_URL: ${{ secrets.CDN_URL }} # Frontline - CDN Url should be set via env var
 
     - name: Publish changelog (Discord)
       run: Tools/actions_changelogs_since_last_run.py
